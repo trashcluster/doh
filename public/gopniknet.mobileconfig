@@ -11,7 +11,7 @@
 				<string>HTTPS</string>
 				<key>ServerAddresses</key>
 				<array>
-					<string>94.23.34.122</string>
+					<string>51.195.116.152</string>
 				</array>
 				<key>ServerURL</key>
 				<string>https://dns.iab.lu/dns-query</string>
