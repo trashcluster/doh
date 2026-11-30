@@ -1,1 +1,1 @@
-[GopnikNet](https://raw.githubusercontent.com/trashcluster/doh/master/gopniknet.mobileconfig)
+[GopnikNet](https://raw.githubusercontent.com/trashcluster/doh/master/public/gopniknet.mobileconfig)
