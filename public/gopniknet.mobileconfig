@@ -12,6 +12,8 @@
 				<key>ServerAddresses</key>
 				<array>
 					<string>51.195.116.152</string>
+					<string>57.129.197.124</string>
+					<string>51.77.137.173</string>
 				</array>
 				<key>ServerURL</key>
 				<string>https://dns.iab.lu/dns-query</string>
